@@ -2,7 +2,7 @@
 
 **Student:** Irene Dickinson
 **Course:** GIST 604B – Open Source GIS
-**Module:** [Module 3 – Python GIS & Containerization]
+**Module:**  3 – Python GIS & Containerization
 **University of Arizona**
 
 ## Project Description
